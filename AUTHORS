@@ -100,3 +100,12 @@ https://gitlab.freedesktop.org/tango/tango-icon-theme
 The Humanity icon theme.
 You can visit the Humanity website here:
 https://launchpad.net/ubuntu/+source/humanity-icon-theme
+
+------------------------------------------------------------------
+
+ATTENTION! 
+This fork ("oldstyle" from https://github.com/Skif-off/elementary-xfce)
+uses icons from previous versions of this icon theme or their modifications,
+so the previous statement may not be accurate.
+(Also, some icons have been removed, which allows applications to use
+their own icons.)
